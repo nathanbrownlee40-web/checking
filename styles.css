@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+header {
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.table-card {
+  margin: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(10px);
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  color: #9ca3af;
+}
+
+tr + tr {
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+select {
+  width: 100%;
+  background: #020617;
+  color: #e5e7eb;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 8px;
+  padding: 6px;
+}
